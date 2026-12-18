@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in | Nuria Kenya</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="https://nuriakenya.com/favicon.ico">
+<link rel="preconnect" href="https://uoxrewjsubwygydnevxw.supabase.co" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announce">
+  <span class="tag">Christmas</span>
+  <span>Merry Christmas from all of us at Nuria. The Christmas shelf is still open.</span>
+  <a href="https://nuriakenya.com/shop/?season=1">Browse Christmas deals</a>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="https://nuriakenya.com/" aria-label="Nuria Kenya home">
+      <svg class="mark" viewBox="0 0 222 227" aria-hidden="true">
+        <path d="M0 50 222 0v222z" fill="#139B48"></path><path d="M0 92 110 168 34 227z" fill="#000"></path>
+      </svg>
+      <span class="word"><b>NURIA</b><span>The Honest Store</span></span>
+    </a>
+    <div class="head-icons">
+      <a href="https://nuriakenya.com/login/" aria-label="Sign in">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><g fill="none"
+          stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><circle cx="12" cy="6" r="4"></circle>
+          <ellipse cx="12" cy="17" rx="7" ry="4"></ellipse></g></svg>
+      </a>
+      <a href="https://nuriakenya.com/login/" aria-label="Wishlist">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path
+          d="M12 20.5s-7.5-4.6-9.2-9.3C1.7 8 3.5 4.8 6.8 4.6c1.9-.1 3.4.9 5.2 3 1.8-2.1 3.3-3.1 5.2-3 3.3.2 5.1 3.4 4 6.6-1.7 4.7-9.2 9.3-9.2 9.3z"
+          fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path></svg>
+      </a>
+      <button type="button" aria-label="Cart">
+        <svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><g fill="none"
+          stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 6h15l-1.5 9h-12z"></path><path d="M6 6L5 3H2"></path>
+          <circle cx="9" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></g></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="split">
+  <aside class="aside">
+    <div class="shelf" aria-hidden="true">
+      <div class="bk b1"><span>Koinange</span></div>
+      <div class="bk b2"><span>Goleman</span></div>
+      <div class="bk b3"><span>Strength</span></div>
+      <div class="bk b4"><span>Order</span></div>
+      <div class="bk b5"><span>Women</span></div>
+      <div class="bk b6"><span>Fate</span></div>
+    </div>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="aside-body">
+      <p class="welcome">Welcome to Nuria</p>
+      <h2>Kenya's stories, delivered to your door.</h2>
+      <ul>
+        <li><i>&#10003;</i> Track every order and download receipts</li>
+        <li><i>&#10003;</i> Save books to your wishlist</li>
+        <li><i>&#10003;</i> Read ebooks and audiobooks in the Nuria app</li>
+      </ul>
+      <dl class="stats">
+        <div><dt>M-Pesa</dt><dd>Pay the way you already do</dd></div>
+        <div><dt>Across Kenya</dt><dd>Delivered to your door</dd></div>
+        <div><dt>Ebooks</dt><dd>Read in the Nuria app</dd></div>
+      </dl>
+    </div>
+  </aside>
+
+  <section class="main">
+    <div class="topbar" aria-hidden="true"></div>
+    <div class="box">
+      <p class="mobile-label">Welcome to Nuria</p>
+      <nav class="tabs" aria-label="Account">
+        <a class="active" href="#" aria-current="page">Sign in</a>
+        <a href="https://nuriakenya.com/register/">Create account</a>
+      </nav>
+      <div class="head">
+        <h1>Welcome back</h1>
+        <p>Sign in to track orders, save books and check out faster.</p>
+      </div>
+
+      <form id="loginForm" novalidate>
+        <div>
+          <label for="email">Email<span class="req">*</span></label>
+          <div class="field" id="emailField">
+            <input id="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="err">
+          </div>
+        </div>
+        <div>
+          <label for="password">Password<span class="req">*</span></label>
+          <div class="field has-toggle" id="pwField">
+            <input id="password" type="password" autocomplete="current-password" required aria-describedby="err">
+            <button type="button" class="toggle" id="showPw" aria-pressed="false" aria-label="Show password">Show</button>
+          </div>
+        </div>
+        <div class="forgot"><a href="https://nuriakenya.com/forgot-password/">Forgot your password?</a></div>
+        <p class="err" id="err" role="alert" aria-live="assertive"></p>
+        <button class="submit" id="btnLogin" type="submit" aria-busy="false">
+          <span class="spin" aria-hidden="true"></span><span id="btnLabel">Sign in</span>
+        </button>
+      </form>
+
+      <div class="panel" id="panel" role="status" aria-live="polite" hidden></div>
+      <div class="actions" id="actions" hidden>
+        <a class="go" id="goOn" href="https://nuriakenya.com/">Continue to Nuria &rarr;</a>
+        <button type="button" id="retry">Try again</button>
+      </div>
+
+      <div class="switch">New to Nuria? <a href="https://nuriakenya.com/register/">Create an account</a></div>
+      <p class="privacy">&#10003; Your details stay private. We never share them.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>&copy; 2026 Nuria Store · The Honest Store</span>
+    <nav>
+      <a href="https://nuriakenya.com/privacy-policy/">Privacy</a>
+      <a href="https://nuriakenya.com/terms-and-conditions/">Terms</a>
+      <a href="https://nuriakenya.com/delivery-policy/">Delivery</a>
+      <a href="https://nuriakenya.com/returns/">Returns</a>
+      <button type="button" class="diag" id="diag">Diagnostics</button>
+    </nav>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+<script>
+  window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body>
+</html>
